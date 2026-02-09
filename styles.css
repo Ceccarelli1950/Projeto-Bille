@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+}
+
+.container {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 100%;
+    color: #989D9C;
+    margin: 40px 55px;
+}
+
+a {
+    margin-left: 10px;
+}
+
+a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.botao-1 {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    color: white;
+    background-color: #665AE1;
+    border: none;
+    padding: 8px 19px;
+    border-radius: 25px;
+    margin-left: 15px;
+}
+
+.botao-1:hover {
+    background-color: #4B3E9D;
+    cursor: pointer;
+}
+
+.botao-1:active {
+    background-color: #2d2563;
+}
+
+img {
+    margin: 90px 110px;
+}
+
+div {
+    display: inline-block;
+    position: absolute;
+    top: 250px;
+}
+
+section {
+    display: inline-block;
+}
+
+h1 {
+    font-family: Montserrat;
+    font-weight: 900;
+    font-size: 100px;
+    line-height: 100%;
+    color: #515151;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 58px;
+    line-height: 100%;
+    color: #515151;
+    margin-bottom: 40px;
+}
+
+p {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    max-width: 560px;
+    text-align: justify;
+    margin-bottom: 45px;
+    color: #848484;
+}
+
+.botao-2 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 100%;
+    border: none;
+    background-color: #ADFF00;
+    padding: 20px 64px;
+    border-radius: 45px;
+    font-size: 18px;
+}
+
+.botao-2:hover {
+    background-color: #9ACD32;
+    cursor: pointer;
+}
+
+.botao-2:active {
+    background-color: #6b8e23;
+}
